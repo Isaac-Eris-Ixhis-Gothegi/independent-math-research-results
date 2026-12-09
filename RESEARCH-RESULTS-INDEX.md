@@ -1,0 +1,17 @@
+# Research results index / 已公开成果索引
+Updated 2026-12-09 UTC. This is an index to the public record, not a priority claim or a complete history of unpublished research.
+
+| Batch | What can be checked |
+| --- | --- |
+| [Initial A/B](README.md) | Specific four-cut reductions and Double-Star switch limits |
+| [Four-pole interfaces](THOMASSEN-FOUR-POLES-2026-12-09.md) | Scoped finite replacements |
+| [Three-edge traces](THOMASSEN-THREE-EDGE-TRACE.md) | Three-crossing witness against necessity of the one-vertex cap |
+| [B3 finite audit](THOMASSEN-B3-FINITE-AUDIT.md) | Fixed-graph switch obstructions and controlled chord results |
+| [A5/B4](THOMASSEN-A5-B4-WITNESSES.md) | Verified reduction and minimum-factor obstructions |
+| [B5/C1](THOMASSEN-B5-C-WITNESSES.md) | Interleaving control and exact R54 value |
+| [A6](THOMASSEN-A6-K2-WITNESSES.md) | Checked K₂ reductions |
+| [A7/B6/C2](THOMASSEN-A7-B6-C2-WITNESSES.md) | Two audited reductions, joint neutral moves and fixed-omission obstruction |
+| [Two-crossing gluing](THOMASSEN-TWO-CROSS-GLUING.md) | Lean-checked local gluing with coverage shared by both shores |
+| [Finite E677 ⇒ E255](https://github.com/Isaac-Eris-Ixhis-Gothegi/e677-e255-research) | Separate historical project and scoped results; the external counterexample is not ours |
+
+The Thomassen conjecture is not solved by these results. Public items are scoped and reproducible where stated. See [provenance](PROVENANCE.md) and the individual notes for explicit verification status and attribution.
