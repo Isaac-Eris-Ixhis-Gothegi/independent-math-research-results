@@ -1,5 +1,5 @@
 # Research results index / 已公开成果索引
-Updated 2026-12-09 UTC. This is an index to the public record, not a priority claim or a complete history of unpublished research.
+Updated 2026-12-10 UTC. This is an index to the public record, not a priority claim or a complete history of unpublished research.
 
 | Batch | What can be checked |
 | --- | --- |
