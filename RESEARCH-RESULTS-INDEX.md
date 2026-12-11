@@ -1,8 +1,10 @@
 # Research results index / 已公开成果索引
-Updated 2026-12-10 UTC. This is an index to the public record, not a priority claim or a complete history of unpublished research.
+Updated 2026-12-11 UTC. This is an index to the public record, not a priority claim or a complete history of unpublished research.
 
 | Batch | What can be checked |
 | --- | --- |
+| [Verified bond theory and finite certificates](THOMASSEN-VERIFIED-BONDS-2026-12-11.md) | Complete Lean source; validated bond and cycle certificates, exact 196-vertex result, and fixed 408-graph benchmark |
+| [Five-cut trace obstruction](THOMASSEN-FIVE-CUT-LIFT-OBSTRUCTION.py) | Original-edge replay of one scoped trace-lift obstruction |
 | [Initial A/B](README.md) | Specific four-cut reductions and Double-Star switch limits |
 | [Four-pole interfaces](THOMASSEN-FOUR-POLES-2026-12-09.md) | Scoped finite replacements |
 | [Three-edge traces](THOMASSEN-THREE-EDGE-TRACE.md) | Three-crossing witness against necessity of the one-vertex cap |

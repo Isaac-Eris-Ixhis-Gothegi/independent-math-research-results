@@ -1,6 +1,14 @@
 # Independent Math Research Results / 独立数学研究成果
 
-**Status:** partial results and reproducible computational witnesses, not a solution of the dominating-cycle conjecture. No priority or novelty claim. We link the existing [E677 record](https://github.com/Isaac-Eris-Ixhis-Gothegi/e677-e255-research) separately; external finite counterexamples are not our results.
+**Status: Thomassen’s dominating-cycle conjecture for snarks remains open (neither proved nor disproved).** This repository contains partial results and reproducible computational witnesses only. No priority or novelty claim. See [Ozeki–Ryjáček–Vrána (2026)](https://doi.org/10.1002/jgt.70113) for the equivalent line-graph problem. We link the existing [E677 record](https://github.com/Isaac-Eris-Ixhis-Gothegi/e677-e255-research) separately; external finite counterexamples are not our results.
+
+## 2026-12-11 UTC: Lean bond theory and finite certificates
+
+- **Arbitrary finite order:** complete zero-`sorry` Lean 4 source snapshot through R13; cyclically 4-edge-connected cubic bond compression, direct bridge to the formal dominating-cycle predicate, and non-containment in a single other bond kernel under the two bridgeless-shore hypotheses. These do not prove existence of a dominating cycle.
+- **Finite verification:** 408 frozen snarks and 16,182,230 independent edge triples, all witnessed in scope; exact edge resistance on 30 generated graphs (23 at least 4, maximum 7); exact circumference 176 on the named 196-vertex graph, with a dominating 176-cycle and resistance 4. The bundled data replay 11 of the 408 without the separately sourced inputs. Larger sampled runs had no final unresolved requests, but did have primary solver timeouts.
+
+Read the [release notes and proof scope](THOMASSEN-VERIFIED-BONDS-2026-12-11.md). Download the [source and certificate bundle](thomassen-verified-bonds-2026-12-11.zip) and [outer SHA-256](thomassen-verified-bonds-2026-12-11.sha256). After verifying and extracting, run `cd verified-bonds && sha256sum -c SHA256SUMS && python3 calibrate.py && python3 ring196.py`. The optional SAT checks and `lake build` use pinned, locally prepared dependencies as described in the release notes.
+
 
 Download the [first reproducibility bundle](thomassen-2026-12-09.zip) and [checksum](SHA256SUMS). Run the checker from the extracted folder.
 ## 2026-12-09 UTC: Thomassen A/B, first public batch
