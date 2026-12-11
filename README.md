@@ -1,6 +1,6 @@
 # Independent Math Research Results / 独立数学研究成果
 
-**Status: Thomassen’s dominating-cycle conjecture for snarks remains open (neither proved nor disproved).** This repository contains partial results and reproducible computational witnesses only. No priority or novelty claim. See [Ozeki–Ryjáček–Vrána (2026)](https://doi.org/10.1002/jgt.70113) for the equivalent line-graph problem. We link the existing [E677 record](https://github.com/Isaac-Eris-Ixhis-Gothegi/e677-e255-research) separately; external finite counterexamples are not our results.
+**Status: Thomassen’s dominating-cycle conjecture for snarks remains open (neither proved nor disproved).** This repository contains partial results and reproducible computational witnesses only. No priority or novelty claim. See [Kabela–Ryjáček–Vrána (2026)](https://doi.org/10.1002/jgt.70113) for the equivalent line-graph problem. We link the existing [E677 record](https://github.com/Isaac-Eris-Ixhis-Gothegi/e677-e255-research) separately; external finite counterexamples are not our results.
 
 ## 2026-12-11 UTC: Lean bond theory and finite certificates
 

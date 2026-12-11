@@ -6,7 +6,7 @@ cyclically 4-edge-connected, of girth at least five, and not properly
 3-edge-colorable. A dominating cycle is one simple cycle incident with
 every original edge, not a collection of cycles. For the equivalent
 line-graph question and open status see
-[Ozeki–Ryjáček–Vrána (2026), DOI 10.1002/jgt.70113](https://doi.org/10.1002/jgt.70113)
+[Kabela–Ryjáček–Vrána (2026), DOI 10.1002/jgt.70113](https://doi.org/10.1002/jgt.70113)
 and the equivalence in [Broersma et al.](https://www.sciencedirect.com/science/article/pii/S0012365X07009387).
 
 ## Arbitrary finite order (Lean 4.36.0)
@@ -132,8 +132,9 @@ individual hashes, not assumed to be any arbitrary 42-vertex file.
 `python3 k3.py your-397.g6 --cert-dir certificates` checks the complete
 ordered hash list (bytes per line, with no trailing newline), verifies
 every cycle against the original edges and optionally emits certificates.
-The unbundled rows are not redistributable on the evidence used for this
-release, so this bundle alone cannot reproduce the full 408-graph run.
+The unbundled rows are not redistributed: provenance and permission
+were not confirmed for the complete input set. This bundle alone cannot
+reproduce the full 408-graph run.
 
 `verify.py GRAPH CERT --graph-sha DIGEST` accepts a connected cubic
 graph JSON `{"n":n,"edges":[[u,v],...]}` and a certificate with
